@@ -10,7 +10,7 @@ import productRoutes from './routes/products.js';
 import orderRoutes from './routes/orders.js';
 
 const app = express();
-const __dirname = path.dirname(fileURLToPath(import.meta.url));
+const here = typeof __dirname !== 'undefined' ? __dirname : path.dirname(fileURLToPath(import.meta.url));
 
 app.use(cors({ origin: process.env.CLIENT_URL || true }));
 app.use(express.json({ limit: '1mb' }));
@@ -21,7 +21,7 @@ app.use('/api/products', productRoutes);
 app.use('/api/orders', orderRoutes);
 app.use('/api', (req, res) => res.status(404).json({ message: 'API route not found' }));
 
-const clientDist = path.resolve(__dirname, '../../client/dist');
+const clientDist = path.resolve(here, '../../client/dist');
 if (!process.env.VERCEL && !process.env.NETLIFY && fs.existsSync(clientDist)) {
   app.use(express.static(clientDist));
   app.get('*', (req, res) => res.sendFile(path.join(clientDist, 'index.html')));
