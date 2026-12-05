@@ -1,0 +1,47 @@
+[35mREADME.md[m[36m:[m[32m1[m[36m:[m# 🐾 The [1;31mBarking[m Lounge — Full-Stack Pet Store
+[35mREADME.md[m[36m:[m[32m26[m[36m:[mThe [1;31mBarking[m Lounge/
+[35mREADME.md[m[36m:[m[32m45[m[36m:[mcd The [1;31mBarking[m Lounge
+[35mREADME.md[m[36m:[m[32m53[m[36m:[mAdmin login after seeding: **admin@The [1;31mBarking[m Lounge.com / admin123** (change it in `server/.env` before seeding).
+[35mREADME.md[m[36m:[m[32m57[m[36m:[m1. Push the `The [1;31mBarking[m Lounge` folder to GitHub.
+[35mclient/index.html[m[36m:[m[32m11[m[36m:[m    <title>The [1;31mBarking[m Lounge — Everything your pet loves</title>
+[35mclient/package-lock.json[m[36m:[m[32m2[m[36m:[m  "name": "The [1;31mBarking[m Lounge-client",
+[35mclient/package-lock.json[m[36m:[m[32m8[m[36m:[m      "name": "The [1;31mBarking[m Lounge-client",
+[35mclient/package-lock.json[m[36m:[m[32m11[m[36m:[m        "The [1;31mBarking[m Lounge": "file:..",
+[35mclient/package-lock.json[m[36m:[m[32m1467[m[36m:[m    "node_modules/The [1;31mBarking[m Lounge": {
+[35mclient/package.json[m[36m:[m[32m2[m[36m:[m  "name": "The [1;31mBarking[m Lounge-client",
+[35mclient/package.json[m[36m:[m[32m12[m[36m:[m    "The [1;31mBarking[m Lounge": "file:..",
+[35mclient/src/api.js[m[36m:[m[32m6[m[36m:[m  const t = token ?? localStorage.getItem('The [1;31mBarking[m Lounge_token');
+[35mclient/src/components/Footer.jsx[m[36m:[m[32m13[m[36m:[m          <Link to="/" className="logo logo-light"><span className="logo-mark"><Paw width={20} height={20} /></span>The [1;31mBarking[m Lounge</Link>
+[35mclient/src/components/Footer.jsx[m[36m:[m[32m25[m[36m:[m          <a href="mailto:support@The [1;31mBarking[m Lounge.com">support@The [1;31mBarking[m Lounge.com</a>
+[35mclient/src/components/Footer.jsx[m[36m:[m[32m29[m[36m:[m        <span>© {new Date().getFullYear()} The [1;31mBarking[m Lounge</span>
+[35mclient/src/components/Navbar.jsx[m[36m:[m[32m47[m[36m:[m        <Link to="/" className="logo" aria-label="The [1;31mBarking[m Lounge home">
+[35mclient/src/components/Navbar.jsx[m[36m:[m[32m48[m[36m:[m          <span className="logo-mark"><Paw width={20} height={20} /></span>The [1;31mBarking[m Lounge
+[35mclient/src/context/AuthContext.jsx[m[36m:[m[32m8[m[36m:[m    try { return JSON.parse(localStorage.getItem('The [1;31mBarking[m Lounge_user')) || null; } catch { return null; }
+[35mclient/src/context/AuthContext.jsx[m[36m:[m[32m14[m[36m:[m    localStorage.setItem('The [1;31mBarking[m Lounge_user', JSON.stringify(user));
+[35mclient/src/context/AuthContext.jsx[m[36m:[m[32m15[m[36m:[m    localStorage.setItem('The [1;31mBarking[m Lounge_token', token);
+[35mclient/src/context/AuthContext.jsx[m[36m:[m[32m33[m[36m:[m    localStorage.removeItem('The [1;31mBarking[m Lounge_user');
+[35mclient/src/context/AuthContext.jsx[m[36m:[m[32m34[m[36m:[m    localStorage.removeItem('The [1;31mBarking[m Lounge_token');
+[35mclient/src/context/CartContext.jsx[m[36m:[m[32m16[m[36m:[m    try { return JSON.parse(localStorage.getItem('The [1;31mBarking[m Lounge_cart')) || []; } catch { return []; }
+[35mclient/src/context/CartContext.jsx[m[36m:[m[32m21[m[36m:[m    localStorage.setItem('The [1;31mBarking[m Lounge_cart', JSON.stringify(items));
+[35mclient/src/index.css[m[36m:[m[32m1[m[36m:[m/* ============ The [1;31mBarking[m Lounge design tokens ============ */
+[35mclient/src/pages/Checkout.jsx[m[36m:[m[32m17[m[36m:[m    try { return JSON.parse(localStorage.getItem('The [1;31mBarking[m Lounge_address')) || blank; } catch { return blank; }
+[35mclient/src/pages/Checkout.jsx[m[36m:[m[32m38[m[36m:[m      localStorage.setItem('The [1;31mBarking[m Lounge_address', JSON.stringify(form));
+[35mserver/.env.example[m[36m:[m[32m2[m[36m:[mMONGO_URI=mongodb://127.0.0.1:27017/The [1;31mBarking[m Lounge
+[35mserver/.env.example[m[36m:[m[32m6[m[36m:[mADMIN_EMAIL=admin@The [1;31mBarking[m Lounge.com
+[35mserver/package-lock.json[m[36m:[m[32m2[m[36m:[m  "name": "The [1;31mBarking[m Lounge-server",
+[35mserver/package-lock.json[m[36m:[m[32m8[m[36m:[m      "name": "The [1;31mBarking[m Lounge-server",
+[35mserver/package-lock.json[m[36m:[m[32m17[m[36m:[m        "The [1;31mBarking[m Lounge": "file:.."
+[35mserver/package-lock.json[m[36m:[m[32m913[m[36m:[m    "node_modules/The [1;31mBarking[m Lounge": {
+[35mserver/package.json[m[36m:[m[32m2[m[36m:[m  "name": "The [1;31mBarking[m Lounge-server",
+[35mserver/package.json[m[36m:[m[32m18[m[36m:[m    "The [1;31mBarking[m Lounge": "file:.."
+[35mserver/src/models/Product.js[m[36m:[m[32m21[m[36m:[m    brand: { type: String, default: 'The [1;31mBarking[m Lounge' },
+[35mserver/src/seed.js[m[36m:[m[32m28[m[36m:[m  ['Rope Tug Toy – Extra Strong', 'Dog', 'Toys', 'The [1;31mBarking[m Lounge', 249, 349, 60, false,
+[35mserver/src/seed.js[m[36m:[m[32m34[m[36m:[m  ['Orthopedic Memory Foam Dog Bed – Large', 'Dog', 'Beds & Housing', 'The [1;31mBarking[m Lounge', 2999, 3999, 10, true,
+[35mserver/src/seed.js[m[36m:[m[32m45[m[36m:[m  ['Catnip Mouse Toys (Set of 3)', 'Cat', 'Toys', 'The [1;31mBarking[m Lounge', 199, 299, 70, false,
+[35mserver/src/seed.js[m[36m:[m[32m49[m[36m:[m  ['Cat Scratching Post Tower 90cm', 'Cat', 'Beds & Housing', 'The [1;31mBarking[m Lounge', 2499, 3299, 8, true,
+[35mserver/src/seed.js[m[36m:[m[32m58[m[36m:[m  ['Wooden Swing & Ladder Set', 'Bird', 'Toys', 'The [1;31mBarking[m Lounge', 299, 399, 30, false,
+[35mserver/src/seed.js[m[36m:[m[32m60[m[36m:[m  ['Large Bird Cage with Stand', 'Bird', 'Beds & Housing', 'The [1;31mBarking[m Lounge', 3499, 4299, 6, true,
+[35mserver/src/seed.js[m[36m:[m[32m65[m[36m:[m  ['Aquarium Starter Kit 40L', 'Fish', 'Beds & Housing', 'The [1;31mBarking[m Lounge', 4999, 5999, 5, true,
+[35mserver/src/seed.js[m[36m:[m[32m72[m[36m:[m  ['Hamster Exercise Wheel 20cm', 'Small Pet', 'Toys', 'The [1;31mBarking[m Lounge', 399, 499, 18, false,
+[35mserver/src/seed.js[m[36m:[m[32m74[m[36m:[m  ['Small Animal Hideout Hut', 'Small Pet', 'Beds & Housing', 'The [1;31mBarking[m Lounge', 349, 449, 2, false,
+[35mserver/src/seed.js[m[36m:[m[32m91[m[36m:[m  const email = process.env.ADMIN_EMAIL || 'admin@The [1;31mBarking[m Lounge.com';
