@@ -1,8 +1,14 @@
 import mongoose from 'mongoose';
 
-export async function connectDB() {
+let cached = null;
+export function connectDB() {
   const uri = process.env.MONGO_URI;
-  if (!uri) throw new Error('MONGO_URI is not set. Copy .env.example to .env and fill it in.');
-  await mongoose.connect(uri);
-  console.log(`MongoDB connected: ${mongoose.connection.host}`);
+  if (!uri) return Promise.reject(new Error('MONGO_URI is not set.'));
+  if (mongoose.connection.readyState === 1) return Promise.resolve(mongoose.connection);
+  if (!cached) {
+    cached = mongoose.connect(uri, { serverSelectionTimeoutMS: 10000 })
+      .then((m) => { console.log(`MongoDB connected: ${m.connection.host}`); return m.connection; })
+      .catch((e) => { cached = null; throw e; });
+  }
+  return cached;
 }
